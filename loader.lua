@@ -1,4 +1,4 @@
-local API = "http://195.123.189.241:25947/"
+local API = "http://195.123.189.241:25947"
 local Http = game:GetService("HttpService")
 local player = game:GetService("Players").LocalPlayer
 
